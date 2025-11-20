@@ -64,9 +64,7 @@ bool ricerca_ele(int v[], int n, int ele){
 ![Risultato della ricerca](immagini/cattura_1.PNG)
 
 ## Autore
-
 Gabriele Henriet - [GitHub](https://github.com/Gabri-dev-C)
 
 ## Licenza
-
 MIT License
