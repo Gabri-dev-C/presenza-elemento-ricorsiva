@@ -1,29 +1,29 @@
 ![C++](https://img.shields.io/badge/C++-Recursion-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Difficulty](https://img.shields.io/badge/Difficulty-Beginner-yellow)
+![Learning](https://img.shields.io/badge/Learning-C++-orange)
 
-## Presenza elemento ricorsiva
+# Recursive element presence
 
 Implementazione ricorsiva dell'algoritmo di ricerca sequenziale che ritorna un booleano.
 
-# Componenti della ricorsione
+## Componenti della ricorsione
 1. **Condizioni di terminazione:** `if(n <= 0)` - `if(v[n-1] == ele)`
 2. **Istruzione di terminazione:** `return false` - `return true`
 3. **Passo di avvicinamento:** `n-1`
 4. **Chiamata ricorsiva:** `return ricerca_seq(v, n-1, ele)`
 
-# Utilizzo
+## Utilizzo
 1. Crea in Code::Blocks un nuovo progetto.
 2. Copia il codice sorgente.
 3. Compila ed esegui.
 
-# Vantaggi
+## Vantaggi
 - **Return early** - si ferma appena trova l'elemento
 - **Codice minimalista** - massima efficienza
 - **Leggibilità** - logica molto chiara
 
-# Codice sorgente
-
+## Codice sorgente
 ```cpp
 #include <iostream>
 
@@ -60,14 +60,13 @@ bool ricerca_ele(int v[], int n, int ele){
 }
 ```
 
-# Output
-
+## Output
 ![Risultato della ricerca](immagini/cattura_1.PNG)
 
-# Autore
+## Autore
 
 Gabriele Henriet - [GitHub](https://github.com/Gabri-dev-C)
 
-# Licenza
+## Licenza
 
 MIT License
